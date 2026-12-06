@@ -1,0 +1,10 @@
+scikit-learn>=1.5.0
+pandas>=2.2.0
+joblib>=1.4.0
+chromadb>=0.5.23
+neo4j>=5.25.0
+langgraph>=0.2.50
+langchain-core>=0.3.25
+langchain-google-genai>=2.0.0
+python-dotenv>=1.0.1
+streamlit>=1.40.0

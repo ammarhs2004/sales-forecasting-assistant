@@ -1,0 +1,12 @@
+# Secrets (NEVER commit real API keys or DB passwords)
+.env
+
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Transient local chat logs (keep logs/test_logs.md deliverable)
+logs/session_log.json
