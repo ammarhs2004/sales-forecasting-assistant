@@ -1,7 +1,6 @@
-# Sales Forecasting Assistant (Project 7)
+# Sales Forecasting Assistant 
 
-**Course:** Introduction to Data Science — Capital University (Faculty of Computers & Artificial Intelligence)  
-**Architecture:** Explicit **LangGraph** Agent (`StateGraph`) + **Google Gemini** + **Scikit-Learn Regression** + **ChromaDB RAG** + **Neo4j Knowledge Graph**
+**Architecture:**  **LangGraph** Agent (`StateGraph`) + **Google Gemini** + **Scikit-Learn Regression** + **ChromaDB RAG** + **Neo4j Knowledge Graph**
 
 ---
 
@@ -20,7 +19,7 @@ All three tools share 100% matching IDs, names, prices, categories, suppliers, a
 
 ---
 
-## 2. Architecture Diagram (Matches PDF Target Architecture)
+## 2. Architecture Diagram
 
 ```mermaid
 flowchart TD
